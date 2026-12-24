@@ -1,0 +1,43 @@
+.panel {
+  min-width: 0;
+  padding: 23px;
+  border: 1px solid #e7e7e7;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 3px 16px rgb(0 0 0 / 4%);
+}
+
+.panel h2 { margin: 0 0 18px; color: #222; font-size: 21px; }
+.form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+.form > label { display: grid; min-width: 0; gap: 6px; color: #444; font-size: 12px; font-weight: 700; }
+.fullField { grid-column: 1 / -1; }
+.form input:not([type="radio"]) { width: 100%; min-width: 0; height: 42px; padding: 0 10px; border: 1px solid #d9d9d9; border-radius: 4px; background: #fff; color: #222; font: inherit; font-weight: 400; }
+.form input:focus { outline: 2px solid #c8a753; outline-offset: 1px; }
+.paymentChoice { min-width: 0; margin: 4px 0 0; padding: 12px; border: 1px solid #ddd; border-radius: 4px; }
+.paymentChoice legend { padding: 0 5px; color: #333; font-size: 12px; font-weight: 700; }
+.paymentChoice label { display: flex; align-items: flex-start; gap: 9px; cursor: default; }
+.paymentChoice input { margin: 3px 0 0; accent-color: #a27b23; opacity: 1; }
+.paymentChoice label span { display: grid; gap: 3px; }
+.paymentChoice strong { color: #222; font-size: 13px; }
+.paymentChoice small { color: #777; font-size: 12px; }
+.notice { margin: 0; padding: 11px 12px; border-radius: 4px; background: #f6f4ee; color: #6b5a30; font-size: 12px; line-height: 1.55; }
+.error { grid-column: 1 / -1; margin: 0; color: #a52626; font-size: 13px; line-height: 1.5; }
+.submitButton { display: flex; min-height: 46px; align-items: center; justify-content: center; padding: 10px 16px; border: 0; border-radius: 4px; background: #222; color: #fff; font-size: 13px; font-weight: 700; text-align: center; cursor: pointer; }
+.submitButton:hover { background: #3c3c3c; }
+.submitButton:disabled { cursor: not-allowed; opacity: .55; }
+.success { border-color: #d8e8da; }
+.successMark { display: grid; width: 42px; height: 42px; place-items: center; margin-bottom: 12px; border-radius: 50%; background: #e7f4e9; color: #287343; font-size: 24px; font-weight: 700; }
+.success h2 { margin-bottom: 11px; }
+.success > p { margin: 9px 0; color: #555; font-size: 13px; line-height: 1.55; overflow-wrap: anywhere; }
+.success > p strong { color: #222; }
+.success .notice { margin: 17px 0; }
+
+@media (max-width: 767px) {
+  .panel { padding: 17px; }
+  .panel h2 { font-size: 19px; }
+}
+
+@media (max-width: 380px) {
+  .form { grid-template-columns: 1fr; }
+  .form > label { grid-column: 1 / -1; }
+}

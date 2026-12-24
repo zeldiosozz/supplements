@@ -1,0 +1,91 @@
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: ifit-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ifit_store
+      POSTGRES_USER: ifit
+      POSTGRES_PASSWORD: ifit_local
+    ports:
+      - "5433:5432"
+    volumes:
+      - ifit_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ifit -d ifit_store"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runner
+    image: ai-website-cloner:latest
+    container_name: ai-website-cloner
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_TELEMETRY_DISABLED=1
+      - DB_PROVIDER=${DB_PROVIDER:-postgres}
+      - SQLITE_PATH=/app/data/ifit.sqlite
+      - DATABASE_URL=postgresql://ifit:ifit_local@db:5432/ifit_store
+    env_file:
+      - path: .env.local
+        required: false
+      - path: .env
+        required: false
+    volumes:
+      - ifit_sqlite_data:/app/data
+    healthcheck:
+      # The slim runner image ships neither wget nor curl; use Node's built-in fetch.
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    image: ai-website-cloner:dev
+    container_name: ai-website-cloner-dev
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${DEV_PORT:-3001}:3000"
+    environment:
+      - NODE_ENV=development
+      - NEXT_TELEMETRY_DISABLED=1
+      - DB_PROVIDER=${DB_PROVIDER:-postgres}
+      - SQLITE_PATH=/app/data/ifit.sqlite
+      - DATABASE_URL=postgresql://ifit:ifit_local@db:5432/ifit_store
+    env_file:
+      - path: .env.local
+        required: false
+      - path: .env
+        required: false
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - /app/.next
+      - ifit_sqlite_data:/app/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:3000/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  ifit_postgres_data:
+  ifit_sqlite_data:

@@ -1,0 +1,650 @@
+[
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/fonts/cairo/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS.woff2",
+    "localPath": "/sites/ifit-eg/assets/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS.woff2",
+    "contentType": "font/woff2",
+    "kind": "font"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/fonts/cairo/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS4J0.woff2",
+    "localPath": "/sites/ifit-eg/assets/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS4J0.woff2",
+    "contentType": "font/woff2",
+    "kind": "font"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/ifit-logo.svg",
+    "localPath": "/sites/ifit-eg/assets/ifit-logo.svg",
+    "contentType": "image/svg+xml",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/december-rewards-home-mobile-en-1.webp",
+    "localPath": "/sites/ifit-eg/assets/december-rewards-home-mobile-en-1.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/ghost-new-arrivals-home-mobile-en.webp",
+    "localPath": "/sites/ifit-eg/assets/ghost-new-arrivals-home-mobile-en.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/neocell-home-banner-mobile-en.webp",
+    "localPath": "/sites/ifit-eg/assets/neocell-home-banner-mobile-en.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/home-hero-chocolate-mobile-en.webp",
+    "localPath": "/sites/ifit-eg/assets/home-hero-chocolate-mobile-en.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/main-banner-mobile.webp",
+    "localPath": "/sites/ifit-eg/assets/main-banner-mobile.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/main-banner-mobileglamylab.webp",
+    "localPath": "/sites/ifit-eg/assets/main-banner-mobileglamylab.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/main-banner-mobile-english.webp",
+    "localPath": "/sites/ifit-eg/assets/main-banner-mobile-english.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/home-banner-rule1-new-arrivals-mobile-en.webp",
+    "localPath": "/sites/ifit-eg/assets/home-banner-rule1-new-arrivals-mobile-en.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/payment-methods-halan-nov2026.webp",
+    "localPath": "/sites/ifit-eg/assets/payment-methods-halan-nov2026.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/nutriville-bundle-nov2026-5-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/nutriville-bundle-nov2026-5-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/waterkind-bundle-nov2026-2-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/waterkind-bundle-nov2026-2-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/waterkind-bundle-nov2026-1-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/waterkind-bundle-nov2026-1-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2023/12/Limitless-Alpha-Creatine-Monohydrate-Micronized-90Serv-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/Limitless-Alpha-Creatine-Monohydrate-Micronized-90Serv-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2024/08/gsw-5lbs-choco-2-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/gsw-5lbs-choco-2-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2023/07/Optimum-Nutrition-Micronized-Creatine-Powder-300-g-1-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/Optimum-Nutrition-Micronized-Creatine-Powder-300-g-1-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2023/10/Limitless-Alpha-Whey-Protein-Concentrate-1.8-kg-vanilla-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/Limitless-Alpha-Whey-Protein-Concentrate-1.8-kg-vanilla-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2023/07/isolate-choc-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/isolate-choc-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2024/12/Limitless-Hydrate-glow-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/Limitless-Hydrate-glow-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2024/12/Limitless-Hydrate-Electrc-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/Limitless-Hydrate-Electrc-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/supplements-380x380.webp",
+    "localPath": "/sites/ifit-eg/assets/supplements-380x380.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/vitamins_-380x380.webp",
+    "localPath": "/sites/ifit-eg/assets/vitamins_-380x380.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/health_-380x380.webp",
+    "localPath": "/sites/ifit-eg/assets/health_-380x380.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/beauty-380x380.webp",
+    "localPath": "/sites/ifit-eg/assets/beauty-380x380.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/dozova-woman-max-30-tablets-front-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/dozova-woman-max-30-tablets-front-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/neocell-liquid-collagen-pomegranate-380x380.webp",
+    "localPath": "/sites/ifit-eg/assets/neocell-liquid-collagen-pomegranate-380x380.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/1805-ghost-legend-pre-workout-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/1805-ghost-legend-pre-workout-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/1802-ghost-clear-whey-protein-isolate-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/1802-ghost-clear-whey-protein-isolate-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/1800-ghost-whey-protein-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/1800-ghost-whey-protein-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/1792-rule-1-r1-whey-blend-protein-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/1792-rule-1-r1-whey-blend-protein-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/1780-rule-1-mens-multi-active-lifestyle-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/1780-rule-1-mens-multi-active-lifestyle-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2023/07/favicon-new-logo.png",
+    "localPath": "/sites/ifit-eg/assets/favicon-new-logo.png",
+    "contentType": "image/png",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/ghost-new-arrivals-home-desktop-en.webp",
+    "localPath": "/sites/ifit-eg/assets/ghost-new-arrivals-home-desktop-en.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/december-rewards-home-desktop-en-1.webp",
+    "localPath": "/sites/ifit-eg/assets/december-rewards-home-desktop-en-1.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/main-banner-desktop-alfa.webp",
+    "localPath": "/sites/ifit-eg/assets/main-banner-desktop-alfa.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/desktop-english.webp",
+    "localPath": "/sites/ifit-eg/assets/desktop-english.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/neocell-home-banner-desktop-en.webp",
+    "localPath": "/sites/ifit-eg/assets/neocell-home-banner-desktop-en.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/home-hero-chocolate-desktop-en.webp",
+    "localPath": "/sites/ifit-eg/assets/home-hero-chocolate-desktop-en.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/main-banner-desktopglamylab-1.webp",
+    "localPath": "/sites/ifit-eg/assets/main-banner-desktopglamylab-1.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/home-banner-rule1-new-arrivals-desktop-en.webp",
+    "localPath": "/sites/ifit-eg/assets/home-banner-rule1-new-arrivals-desktop-en.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2023/07/serious-mass-choco-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/serious-mass-choco-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2025/02/DY-Creatine-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/DY-Creatine-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2024/05/Omega-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/Omega-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/1816-naturesplus-vitamin-d3-k2-2500iu-120mcg-90-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/1816-naturesplus-vitamin-d3-k2-2500iu-120mcg-90-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/1815-naturesplus-iron-40mg-90-tablets-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/1815-naturesplus-iron-40mg-90-tablets-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/1814-natures-way-krebs-magnesium-potassium-complex-120-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/1814-natures-way-krebs-magnesium-potassium-complex-120-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/supplements-700x700.webp",
+    "localPath": "/sites/ifit-eg/assets/supplements-700x700.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/vitamins_-700x700.webp",
+    "localPath": "/sites/ifit-eg/assets/vitamins_-700x700.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/health_-700x700.webp",
+    "localPath": "/sites/ifit-eg/assets/health_-700x700.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/11/beauty-700x700.webp",
+    "localPath": "/sites/ifit-eg/assets/beauty-700x700.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/whey-protein-isolate-category-1200-warm-gray-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/whey-protein-isolate-category-1200-warm-gray-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/whey-protein-category-1200-warm-gray-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/whey-protein-category-1200-warm-gray-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/bcaa-eaa-category-1200-warm-gray-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/bcaa-eaa-category-1200-warm-gray-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/weight-gainer-category-1200-warm-gray-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/weight-gainer-category-1200-warm-gray-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/creatine-category-1200-warm-gray-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/creatine-category-1200-warm-gray-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/weight-loss-category-1200-warm-gray-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/weight-loss-category-1200-warm-gray-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/fat-burners-category-1200-warm-gray-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/fat-burners-category-1200-warm-gray-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/pre-workouts-category-1200-warm-gray-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/pre-workouts-category-1200-warm-gray-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/multivitamins-category-1200-warm-gray-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/multivitamins-category-1200-warm-gray-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/womens-health-category-1200-warm-gray-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/womens-health-category-1200-warm-gray-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/fish-oil-omegas-category-1200-warm-gray-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/fish-oil-omegas-category-1200-warm-gray-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/08/10-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/10-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/08/1-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/1-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/08/12-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/12-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/08/7-1-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/7-1-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/08/8-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/8-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/08/9-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/9-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2024/05/C-maged-f-309x300.webp",
+    "localPath": "/sites/ifit-eg/assets/C-maged-f-309x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/on-optimum-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/on-optimum-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/max-muscle-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/max-muscle-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/musleadd-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/musleadd-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/now-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/now-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/nutriville-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/nutriville-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/solaray-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/solaray-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/oragnic-nutrition-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/oragnic-nutrition-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/limitless_alpha-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/limitless_alpha-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/puritans-pride-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/puritans-pride-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/natures-way-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/natures-way-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/sofilife-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/sofilife-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/natrol-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/natrol-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/limitless-naturals-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/limitless-naturals-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/ifit-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/ifit-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/nutrex-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/nutrex-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/10/red-rex-brand-logo-500-300x300.webp",
+    "localPath": "/sites/ifit-eg/assets/red-rex-brand-logo-500-300x300.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/05/pp-blog-400x267.webp",
+    "localPath": "/sites/ifit-eg/assets/pp-blog-400x267.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/05/omega-3-400x267.webp",
+    "localPath": "/sites/ifit-eg/assets/omega-3-400x267.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/05/electrolytes-400x267.webp",
+    "localPath": "/sites/ifit-eg/assets/electrolytes-400x267.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2025/04/blog-1.jpg-400x267.webp",
+    "localPath": "/sites/ifit-eg/assets/blog-1.jpg-400x267.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/05/amino-400x267.webp",
+    "localPath": "/sites/ifit-eg/assets/amino-400x267.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2025/04/blog-2.jpg-400x267.webp",
+    "localPath": "/sites/ifit-eg/assets/blog-2.jpg-400x267.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/december-rewards-home-desktop-ar-1.webp",
+    "localPath": "/sites/ifit-eg/assets/december-rewards-home-desktop-ar-1.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/ghost-new-arrivals-home-desktop-ar.webp",
+    "localPath": "/sites/ifit-eg/assets/ghost-new-arrivals-home-desktop-ar.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/home-hero-chocolate-desktop-ar.webp",
+    "localPath": "/sites/ifit-eg/assets/home-hero-chocolate-desktop-ar.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/neocell-home-banner-desktop-ar.webp",
+    "localPath": "/sites/ifit-eg/assets/neocell-home-banner-desktop-ar.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/main-banner-desktopbreath-arabic.webp",
+    "localPath": "/sites/ifit-eg/assets/main-banner-desktopbreath-arabic.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/main-banner-desktop-glamylab-arabic.webp",
+    "localPath": "/sites/ifit-eg/assets/main-banner-desktop-glamylab-arabic.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/main-banner-desktop-arabic.webp",
+    "localPath": "/sites/ifit-eg/assets/main-banner-desktop-arabic.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/home-banner-rule1-new-arrivals-desktop-ar.webp",
+    "localPath": "/sites/ifit-eg/assets/home-banner-rule1-new-arrivals-desktop-ar.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/home-banner-rule1-new-arrivals-mobile-ar.webp",
+    "localPath": "/sites/ifit-eg/assets/home-banner-rule1-new-arrivals-mobile-ar.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/ghost-new-arrivals-home-mobile-ar.webp",
+    "localPath": "/sites/ifit-eg/assets/ghost-new-arrivals-home-mobile-ar.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/home-hero-chocolate-mobile-ar.webp",
+    "localPath": "/sites/ifit-eg/assets/home-hero-chocolate-mobile-ar.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/neocell-home-banner-mobile-ar.webp",
+    "localPath": "/sites/ifit-eg/assets/neocell-home-banner-mobile-ar.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/main-banner-mobilebreath-arabic.webp",
+    "localPath": "/sites/ifit-eg/assets/main-banner-mobilebreath-arabic.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/main-banner-mobileglamylabp-arabic.webp",
+    "localPath": "/sites/ifit-eg/assets/main-banner-mobileglamylabp-arabic.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/main-banner-mobilearabic-1.webp",
+    "localPath": "/sites/ifit-eg/assets/main-banner-mobilearabic-1.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  },
+  {
+    "sourceUrl": "https://ifit-eg.com/wp-content/uploads/2026/12/december-rewards-home-mobile-ar-1.webp",
+    "localPath": "/sites/ifit-eg/assets/december-rewards-home-mobile-ar-1.webp",
+    "contentType": "image/webp",
+    "kind": "image"
+  }
+]

@@ -1,0 +1,1 @@
+ALTER TABLE "orders" ADD CONSTRAINT "orders_payment_method_cod_only" CHECK ("orders"."payment_method" = 'cash_on_delivery');

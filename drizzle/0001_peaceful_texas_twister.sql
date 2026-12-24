@@ -1,0 +1,1 @@
+CREATE INDEX "product_shelves_shelf_position_idx" ON "product_shelves" USING btree ("shelf","position");
